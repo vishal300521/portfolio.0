@@ -1,5 +1,7 @@
 # Vishal Kumar — Portfolio
 
+**Live site: https://portfolio-0-lake.vercel.app**
+
 Premium animated portfolio of **Vishal Kumar**, BTech Computer Science & Engineering
 student at Lovely Professional University (2025–29), based in India.
 
